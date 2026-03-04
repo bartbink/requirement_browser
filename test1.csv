@@ -1,0 +1,14 @@
+Numer,Type,Requirement/Element,Source,Fulfills,Met
+,,,,,false
+O003,Operational,New Item Description,Article 16b,NA,false
+O001,Operational,New Operational Description,,NA,false
+S001,Security,New Item Description,,NA,false
+E001,Element,New Item Description,,S001,false
+I001,Security,New Item Description,,O003,false
+L002,Legal,New Item Description,,NA,false
+T001,Technical,New Item Description,,L002,false
+F001,Functional,New Item Description,,T001,false
+I002,Information,New Item Description,,F001,false
+O002,Operational,New Item Description,,I002,false
+S002,Security,New Item Description,,O002,false
+C001,CustomCube,New Item Description,,S002,false

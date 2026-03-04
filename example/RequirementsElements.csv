@@ -1,0 +1,12 @@
+Numer,Type,Requirement/Element,Source,Fulfills,Met
+I010,Information,New operational Description,,E003,false
+G001,gdp,listed name: a company must have 1 or more listed names in the (commercial) register,,L001,false
+L001,Legal,legal requirement test,Article 16b,NA,false
+L002,Legal,New Item Description legal test 2,Article 16b,NA,false
+E003,Operational,New Element Description,,L001,false
+S001,Security,New Item Description,,NA,false
+L004,Legal,New Item Description,,NA,false
+L003,Legal,New Item Description,,NA,false
+I001,Information,New operational Description,,E003,false
+T001,Technical,New Item Description,,E003,false
+I002,Information,New Item Description,,T001,false
